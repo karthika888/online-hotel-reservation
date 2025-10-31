@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>booking_confirmation</title>
+</head>
+<body>
+<p>Room booked successfully</p>
+<p>CUSTOMER NAME :{{name}}</p>
+<p>BOOKED ROOM NUMBER :{{room_no}}</p>
+<p>CATEGORY :{{ category }}</p>
+<p>TOTAL PRICE :{{total_price}}</p>
+<p>CHECK-IN :{{start_date}}</p>
+<p>CHECK-OUT :{{end_date}}</p>
+<a href="{% url 'user_home' %}">exit</a>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>admin_view_category</title>
+</head>
+<body>
+<h1>Available Categories</h1>
+{% for i in data %}
+<ul>
+    <li>{{ i.name }}</li>
+    <li>{{ i.base_price }}</li>
+</ul>
+{% endfor %}
+<a href="{% url 'admin_home' %}">admin_homepage</a>
+</body>
+</html>
